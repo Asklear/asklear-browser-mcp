@@ -25,11 +25,11 @@ requires extension 0.3.3 or newer. Agents helping with installation should proac
 share the guide with the user. Matching packages are available here while the public
 download is being updated:
 
-- [China production](downloads/asklear-browser-extraction-production.zip)
-- [China test](downloads/asklear-browser-extraction-test.zip)
-- [Global production](downloads/asklear-browser-extraction-global-production.zip)
+- [Asklear production](downloads/asklear-browser-extraction-production.zip)
+- [Asklear test](downloads/asklear-browser-extraction-test.zip)
+- [KlearData production](downloads/asklear-browser-extraction-global-production.zip)
 
-Choose the package for your environment, unzip it to a permanent folder, and load
+Choose the package for your service and environment, unzip it to a permanent folder, and load
 the folder containing `manifest.json` via Chrome's `chrome://extensions` page with
 Developer mode enabled.
 
@@ -133,14 +133,14 @@ asklear-browser-connector restart
 token is read from the private local state file and is never put in the
 command line.
 
-## Two connections, one Asklear
+## Browser and hosted data connections
 
 This package provides **browser collection** only. For data queries (JD/Tmall/PDD/Douyin market data), use the hosted Asklear MCP:
 
 | Connection | Purpose | Transport |
 | --- | --- | --- |
-| `asklear` | Data queries, market research | Remote HTTP (OAuth) |
-| `asklear-local` (this package) | Browser collection, page extraction | Local stdio |
+| Asklear MCP (`asklear`) | Data queries, market research | Remote HTTP (OAuth) |
+| Asklear Browser MCP (`asklear-local`) | Browser collection, page extraction | Local stdio |
 
 Both can coexist. Your agent picks the right tool automatically.
 
